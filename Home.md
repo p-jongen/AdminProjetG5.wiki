@@ -21,7 +21,7 @@ spécifiques aux services)
 développées
 6. Avoir documenté la procédure d’installation (et toute autre information
 jugée intéressante) sur le Wiki de la page Github de votre groupe
-3
+
 A la fin du projet, vous devrez :
 1. Remettre un rapport synthétisant les rapports intermédiaires remis
 au cours du semestre
