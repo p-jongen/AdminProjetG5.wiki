@@ -26,11 +26,13 @@ Sécurisation des VPS...........................................................
 ## Web
 Les trois sites fournissent une page HTML.....................................✅
 
-Le serveur B2B accède à une DB...
+Le serveur B2B accède à une DB.........................................................🔜
 
-L'intranet n'est pas accessible au public
+L'intranet est fonctionnel.......................................................................🆘
 
+Un proxy est mis en place.....................................................................................🆘
 
+Un reverse proxy est mis en place.................................................🆘
 
 ## DNS
 
