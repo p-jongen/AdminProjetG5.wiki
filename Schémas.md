@@ -1,3 +1,3 @@
-Schémas logique
+## Schémas logique
 
-Schémas Physique
+## Schémas Physique
