@@ -24,6 +24,9 @@ Utilisation de Docker..............................🆘
 Sécurisation des VPS..............................🆘
 
 ## Web
+Les trois sites sont créer.................
+Le serveur B2B accède à une DB...
+L'intranet n'est pas accessible au public
 
 ## DNS
 
