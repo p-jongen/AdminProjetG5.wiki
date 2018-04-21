@@ -1,4 +1,4 @@
 ## Schémas Logique
-![](https://www.lucidchart.com/invitations/accept/356e9423-7ab1-4991-821b-ecab245d2fdc)
+![](https://image.noelshack.com/fichiers/2018/16/6/1524329207-diagramme-reseau-generique-1.png)
 
 ## Schémas Physique
