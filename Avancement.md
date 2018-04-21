@@ -1,11 +1,13 @@
 ## Légendes
 ✅ : terminer
+
 🔜 : en cours
+
 🆘 : non-commencer 
 
 ## Généralités
 
-Rapport client...........................................🔜
+Rapport client............................................🔜
 
 Rapport technique..................................🔜
 
