@@ -8,9 +8,9 @@ Ce projet utilise l'image docker issu de [tvial/docker-mailserver/](https://hub.
 `$ docker pull tvial/docker-mailserver:latest`
 
 #### Récupérer le _docker-compose.yml_, le _.env_ ainsi que le _setup.sh_
-`$ curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh`
-`$ curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist`
-`$ curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist`
+> `$ curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh`
+> `$ curl -o docker-compose.yml https://raw.githubusercontent.com/tomav/docker-mailserver/master/docker-compose.yml.dist`
+> `$ curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/.env.dist`
 
 #### Modifier le fichier _.env_ 
 En modifiant le fichier _.env_, à votre guise, vous allez générer votre propre _docker-compose.yml_.
