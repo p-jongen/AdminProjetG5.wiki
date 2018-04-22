@@ -14,7 +14,7 @@ $docker build -t dnsimage
 
 ### Exécution de l'image
 
-$ sudo docker run -d --name=DNS --dns=127.0.0.1 --publish=53:53/udp --publish=10000:10000 --volume=/srv/docker/bind:/data --env='ROOT_PASSWORD=painperdu' dnsimage
+`$ sudo docker run -d --name=DNS --dns=127.0.0.1 --publish=53:53/udp --publish=10000:10000 --volume=/srv/docker/bind:/data --env='ROOT_PASSWORD=painperdu' dnsimage`
 
 $ ufw status
 
