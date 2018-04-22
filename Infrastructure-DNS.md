@@ -4,9 +4,7 @@ Pour notre serveur DNS, nous employons bind. Nous avons tester de personnaliser 
 
 ## Installation
 
-### Telechargement de la dernière version de l'image
-
-$docker pull hermandl/   //TODO ??? 
+###Pull Dockerfile ?
 
 ### Création d'une image DNS à partir du Dockerfile
 
