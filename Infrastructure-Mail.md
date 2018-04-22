@@ -31,3 +31,5 @@ Vérifier que docker-compose 1.6 ou supérieur est bien installer.
 # Utilisation
 
 # Problèmes rencontrés
+### Problème au niveau du _docker-compose.yml_
+Nous avons rencontrez un problèmes lorsque nous avons directement changer le contenu du fichier _docker-compose.yml_, de cause d'indentation probablement. Pour cette raison nous vous conseillons d'utiliser le _.env_ afin de modifier votre _docker-compose.yml_.
