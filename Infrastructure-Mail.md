@@ -20,7 +20,13 @@ En modifiant le fichier _.env_, à votre guise, vous allez générer votre propr
 Vérifier que docker-compose 1.6 ou supérieur est bien installer.
 
 ### Créer vos compte mail
+`$ ./setup.sh email add <user@domain> [<password>]`
 
+### Générer les clés DKIM
+`$ ./setup.sh config dkim`
+
+### Lancer votre conteneur docker
+`$ docker-compose up -d mail`
 
 # Utilisation
 
