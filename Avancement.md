@@ -37,5 +37,18 @@ Un reverse proxy est mis en place...............................................
 ## DNS
 
 ## Mail
+Chaque employés possède une adresses mails.........................✅
+
+Les boîtes mail sont consultable depuis un serveur................🔜
+
+Les boîtes mail sont consultable n’importe où.........................🔜
+
+L'envoi de mails est fonctionnel.....................................................🆘
+
+La réceptions de mails est fonctionnel........................................🆘
+
+Un portail Webmail est installé......................................................🔜
+
+La connexions mail est  sécurisé....................................................🆘
 
 ## VoIP
