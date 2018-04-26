@@ -18,11 +18,11 @@ Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 ``
+
 <VirtualHost *:80>
 	ServerAdmin votre-mail@monsite1.fr
 	ServerName monsite1.fr
 	ServerAlias www.monsite1.fr
-	
 	DocumentRoot /var/www/monsite1
 	<Directory />
 		Options FollowSymLinks
