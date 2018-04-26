@@ -18,9 +18,9 @@ Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
-   <VirtualHost *:80>
+        <VirtualHost *:80>
 
-   ServerAdmin philemon.jongen@wt5.ephec-ti.be
+        ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
 	ServerName wt5.ephec-ti.be
 
@@ -48,7 +48,7 @@ Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
 	</Directory>
 
-  </VirtualHost>
+        </VirtualHost>
 ### Liées les .conf et les site
 Actions à répéter pour autant de site que désirer
 ```
