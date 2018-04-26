@@ -17,14 +17,17 @@ $ apt-get install apache2
 Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).<br>
-`<VirtualHost *:80><br>
-ServerAdmin votre-mail@monsite1.fr
+`
 
-	ServerName monsite1.fr
+<VirtualHost *:80>
 
-	ServerAlias www.monsite1.fr
+ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
-	DocumentRoot /var/www/monsite1
+	ServerName wt5.ephec-ti.be
+
+	ServerAlias www.wt5.ephec-ti.be
+
+	DocumentRoot /var/www/monsite
 
 	<Directory /><br>
 
@@ -34,7 +37,7 @@ ServerAdmin votre-mail@monsite1.fr
 
 	</Directory>
 
-	<Directory /var/www/monsite1>
+	<Directory /var/www/monsite>
 
 		Options Indexes FollowSymLinks MultiViews
 
