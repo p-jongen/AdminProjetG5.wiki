@@ -27,7 +27,7 @@ Les trois sites fournissent une page HTML.....................................�
 
 Le serveur B2B accède à une DB.........................................................🔜
 
-L'intranet est fonctionnel.......................................................................🆘
+L'intranet est fonctionnel.......................................................................🔜
 
 Un proxy est mis en place.....................................................................🆘
 
@@ -38,30 +38,30 @@ Le NS est configuré correctement...............................................
 
 Le NS est fonctionnel.............................................................................✅
 
-Le SOA est correct..................................................................................🆘
+Le SOA est correct..................................................................................✅
 
-Les RR des sites sont présents..........................................................🆘
+Les RR des sites sont présents..........................................................✅
 
-Le RR pour le mail est OK...................................................................🆘
+Le RR pour le mail est OK...................................................................✅
 
 Le RR pour la VoIP est OK..................................................................🆘
 
-Le Résolveur est fonctionnel............................................................🆘
+Le Résolveur est fonctionnel............................................................✅
 
 Le Résolveur n'est accessible qu'au employé............................🆘
 ## Mail
 Chaque employés possède une adresses mails.........................✅
 
-Les boîtes mail sont consultable depuis un serveur................🔜
+Les boîtes mail sont consultable depuis un serveur................✅
 
-Les boîtes mail sont consultable n’importe où.........................🔜
+Les boîtes mail sont consultable n’importe où.........................✅
 
-L'envoi de mails est fonctionnel.....................................................🆘
+L'envoi de mails est fonctionnel.....................................................✅
 
-La réceptions de mails est fonctionnel........................................🆘
+La réceptions de mails est fonctionnel........................................✅
 
 Un portail Webmail est installé......................................................🔜
 
-La connexions mail est  sécurisé....................................................🆘
+La connexions mail est  sécurisé....................................................✅
 
 ## VoIP
