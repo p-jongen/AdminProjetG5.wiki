@@ -1,1 +1,7 @@
-Présentation des différentes infrastructure à installer
+#Différente infrastructures
+
+##Infrastructure WEB
+
+##Infrastructure DNS
+
+##Infrastructure Mail
