@@ -1,9 +1,9 @@
 ## Légendes
-✅ : terminer
+✅ : terminé
 
 🔜 : en cours
 
-🆘 : non-commencer 
+🆘 : non-commencé 
 ## Généralités
 
 Rapport client..............................................................................................✅
@@ -20,7 +20,7 @@ Wiki............................................................................
 
 Utilisation de Docker................................................................................🆘
 
-Sécurisation des VPS................................................................................🆘
+Sécurisation des VPS................................................................................✅
 
 ## Web
 Les trois sites fournissent une page HTML.....................................✅
@@ -48,20 +48,20 @@ Le RR pour la VoIP est OK.......................................................
 
 Le Résolveur est fonctionnel............................................................✅
 
-Le Résolveur n'est accessible qu'au employé............................🆘
+Le Résolveur n'est accessible qu'aux employés............................🆘
 ## Mail
-Chaque employés possède une adresses mails.........................✅
+Chaque employés possède une adresse mail.........................✅
 
 Les boîtes mail sont consultable depuis un serveur................✅
 
-Les boîtes mail sont consultable n’importe où.........................✅
+Les boîtes mail sont consultables n’importe où.........................✅
 
 L'envoi de mails est fonctionnel.....................................................✅
 
-La réceptions de mails est fonctionnel........................................✅
+La réception de mails est fonctionnelle........................................✅
 
 Un portail Webmail est installé......................................................🔜
 
-La connexions mail est  sécurisé....................................................✅
+La connexion mail est  sécurisée....................................................✅
 
 ## VoIP
