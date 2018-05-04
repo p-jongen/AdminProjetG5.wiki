@@ -50,7 +50,7 @@ Le Résolveur est fonctionnel...................................................
 
 Le Résolveur n'est accessible qu'aux employés............................🆘
 ## Mail
-Chaque employés possède une adresse mail.........................✅
+Chaque employés possèdent une adresse mail.........................✅
 
 Les boîtes mail sont consultable depuis un serveur................✅
 
