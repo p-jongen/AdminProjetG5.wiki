@@ -22,6 +22,7 @@ Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine). Ils sont a m
         ServerAdmin philemon.jongen@wt5.ephec-ti.be
         ServerName wt5.ephec-ti.be
         ServerAlias www.wt5.ephec-ti.be
+
         DocumentRoot /var/www/monsite
         <Directory /><br>
             Options FollowSymLinks
@@ -47,6 +48,7 @@ Il se trouve dans _etc/apache2/_. Il à été modifier comme suit :
             Order deny,allow
             Allow from all
         </Directory>
+
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
