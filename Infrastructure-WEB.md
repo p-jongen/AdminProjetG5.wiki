@@ -18,8 +18,7 @@ Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
-    <VirtualHost *:80>
-    
+    <VirtualHost *:80><br>
         ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
         ServerName wt5.ephec-ti.be
@@ -28,15 +27,15 @@ Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
         DocumentRoot /var/www/monsite
 
-	<Directory /><br>
+        <Directory /><br>
 
             Options FollowSymLinks
 
             AllowOverride None
 
-	</Directory>
+        </Directory>
 
-	<Directory /var/www/monsite>
+        <Directory /var/www/monsite>
 
             Options Indexes FollowSymLinks MultiViews
 
