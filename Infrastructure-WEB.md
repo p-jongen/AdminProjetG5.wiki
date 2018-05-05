@@ -28,6 +28,7 @@ Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine). Ils sont a m
             Options FollowSymLinks
             AllowOverride None
         </Directory>
+
         <Directory /var/www/monsite>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride None
