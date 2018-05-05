@@ -18,35 +18,35 @@ Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
-<VirtualHost *:80>
+    <VirtualHost *:80>
     
-    ServerAdmin philemon.jongen@wt5.ephec-ti.be
+        ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
-	ServerName wt5.ephec-ti.be
+        ServerName wt5.ephec-ti.be
 
-	ServerAlias www.wt5.ephec-ti.be
+        ServerAlias www.wt5.ephec-ti.be
 
-	DocumentRoot /var/www/monsite
+        DocumentRoot /var/www/monsite
 
 	<Directory /><br>
 
-		Options FollowSymLinks
+            Options FollowSymLinks
 
-		AllowOverride None
+            AllowOverride None
 
 	</Directory>
 
 	<Directory /var/www/monsite>
 
-		Options Indexes FollowSymLinks MultiViews
+            Options Indexes FollowSymLinks MultiViews
 
-		AllowOverride None
+            AllowOverride None
 
-		Order allow,deny
+            Order allow,deny
 
-		allow from all
+            allow from all
 
-	</Directory>
+        </Directory>
 
         </VirtualHost>
 ### Liées les .conf et les site
