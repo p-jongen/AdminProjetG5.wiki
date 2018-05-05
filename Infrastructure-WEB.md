@@ -1,5 +1,5 @@
 # Explication
-Notre serveur web se base sur le Virtualhost avec comme serveur Apache2.
+Notre serveur web se base sur le Virtualhost avec comme serveur Apache2. L'opération à été répeter pour autant de pages web qu'il y avait à faire.
 
 # Installation
 ### Créer un conteneur docker 
@@ -18,9 +18,8 @@ Mettez les pars exemples dans _var/www/_.
 ### Créer les fichier _.conf_ pour les différentes pages web
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
-        <VirtualHost *:80>
-
-        ServerAdmin philemon.jongen@wt5.ephec-ti.be
+<VirtualHost *:80>
+    ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
 	ServerName wt5.ephec-ti.be
 
