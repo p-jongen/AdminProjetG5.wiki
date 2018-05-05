@@ -19,6 +19,7 @@ Mettez les pars exemples dans _var/www/_.
 Ils se trouve dans _etc/apache2/sites-available/_ (dans la racine).
 
 <VirtualHost *:80>
+    
     ServerAdmin philemon.jongen@wt5.ephec-ti.be
 
 	ServerName wt5.ephec-ti.be
