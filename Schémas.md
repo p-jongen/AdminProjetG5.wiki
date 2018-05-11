@@ -1,5 +1,5 @@
 ## Schémas Logique
-![](https://image.noelshack.com/fichiers/2018/18/5/1525442805-diagramme-reseau-generique-2.png)
+![](https://image.noelshack.com/fichiers/2018/19/5/1526026414-diagramme-reseau-generique-3.png)
 
 ## Schémas Physique
-![](https://image.noelshack.com/fichiers/2018/18/5/1525442596-diagramme-reseau-generique-1.png)
+![](https://image.noelshack.com/fichiers/2018/19/5/1526026412-diagramme-reseau-generique-4.png)
