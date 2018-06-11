@@ -34,13 +34,13 @@ USE jouets;
 
 Créer une table et y ajouté des valeurs<br>
 ```
-CREATE TABLE jouetsVente(id INT, nom VARCHAR(20), prix INT);
-INSERT INTO jouetsVente (id,nom,prix) VALUES(1,"cheval",10);
-INSERT INTO jouetsVente (id,nom,prix) VALUES(2,"canard",6);
-INSERT INTO jouetsVente (id,nom,prix) VALUES(3,"peluche",15);
-INSERT INTO jouetsVente (id,nom,prix) VALUES(4,"dragon",25);
+CREATE TABLE tablename(id INT, nom VARCHAR(20), prix INT);
+INSERT INTO tablename (id,nom,prix) VALUES(idvalue,"nomvalue",10);
 ```
 
 ## Utilisation
+L'utilisation et l'entretiens de la base de donnée mysql est assez simple, il vous suffit d'utiliser les même commandes que dans l'installation.<br>
+Vous pouvez par exemple créer une nouvelle table composé de différentes colonnes et y placé des valeurs assez aisément.
 
 ## Problèmes rencontré
+Nous n'avons rencontrez aucun problème lors de cette installations.
