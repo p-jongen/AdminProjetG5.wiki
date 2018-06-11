@@ -29,8 +29,7 @@ Pour connaitre l’adresse IP d'un site grace au DNS de "localhost"
 
 ``` dig @localhost www.google.com ```
 
-``` nmap -Pn [VPS] ```
-
+``` nmap -Pn vps517682.ovh.net ```
 
 ## Problème rencontré
 
