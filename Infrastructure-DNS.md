@@ -3,27 +3,27 @@ Pour notre serveur DNS, nous employons bind. Nous avons tester de personnaliser 
 
 
 ## Installation
-``` test ```
 
-
-###Pull Dockerfile ?
+###Pull Dockerfile
+Tout d'abord il nous faut construire l'image de Bind. Une image nous a été proposer pas notre professeur, nous avons donc choisi celle là. Voici la commande pour la pull
+```sudo docker pull sameersbn/bind ```
 
 ### Création d'une image DNS à partir du Dockerfile
 
-$docker build -t dnsimage
+```docker build -t dnsimage ```
 
 ### Exécution de l'image
 
-`$ sudo docker run -d --name=DNS --dns=127.0.0.1 --publish=53:53/udp --publish=10000:10000 --volume=/srv/docker/bind:/data --env='ROOT_PASSWORD=painperdu' dnsimage`
+``` sudo docker run -d --name=DNS --dns=127.0.0.1 --publish=53:53/udp --publish=10000:10000 --volume=/srv/docker/bind:/data --env='ROOT_PASSWORD=painperdu' dnsimage```
 
-$ ufw status
+``` ufw status ```
 
 ### Acces au container
 
 $docker exec -it DNS bash
 
-
-
 ## Utilisation
+
+
 
 ## Problème rencontré
