@@ -1,29 +1,35 @@
 ## Explication
-Pull derniere image
-sudo docker pull mysql/mysql-server:latest
 
-start le container
-sudo docker container run --detach --name mysql -e MYSQL_ROOT_PASSWORD=centos mysql:latest
+## Installation
+Tout d'abord, il vous faut pull la dernière image mysql officiel
+```$ sudo docker pull mysql/mysql-server:latest```
 
-Accedez a votre db
-sudo docker exec -it mysql mysql -uroot -p
+Démarré ensuite le container grace à l'image mysql officiel
+```$ sudo docker container run --detach --name mysql -e MYSQL_ROOT_PASSWORD=centos mysql:latest```
 
-Créer user
-CREATE USER 'nom_user'@'ip_container_web' IDENTIFIED BY 'password';
+Accedez ensuite à mysql en ligne de commande 
+```$ sudo docker exec -it mysql mysql -uroot -p```
 
-Grant les privilege
-GRANT ALL ON *.* TO 'lucie'@'172.17.0.4';
+Créer y un nouveau user
+```CREATE USER 'nom_user'@'ip_container_web' IDENTIFIED BY 'password';```
 
-Création de la Database
+Donner au user que vous venez de créer tout les privilèges
+```GRANT ALL ON *.* TO 'lucie'@'172.17.0.4';```
+
+Créer une database
+```
 CREATE DATABASE jouets;
 USE jouets;
+```
+
+Créer une table et y ajouté des valeurs
+```
 CREATE TABLE jouetsVente(id INT, nom VARCHAR(20), prix INT);
 INSERT INTO jouetsVente (id,nom,prix) VALUES(1,"cheval",10);
 INSERT INTO jouetsVente (id,nom,prix) VALUES(2,"canard",6);
 INSERT INTO jouetsVente (id,nom,prix) VALUES(3,"peluche",15);
 INSERT INTO jouetsVente (id,nom,prix) VALUES(4,"dragon",25);
-
-## Installation
+```
 
 ## Utilisation
 
