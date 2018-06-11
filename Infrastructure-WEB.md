@@ -5,7 +5,7 @@ Notre serveur web se base sur le Virtualhost avec comme serveur Apache2. L'opér
 ### Créer une image grace au Dockerfile
 Dans le path contenant le [Dockerfile](https://github.com/p-jongen/AdminProjetG5/blob/master/web/Dockerfile) ainsi que le fichier _[apache-config.conf](https://github.com/p-jongen/AdminProjetG5/blob/master/web/apache-config.conf)_ effectuer la commande suivante:
 ```
-$ sudo docker build -t nom_image
+$ sudo docker build -t nom_image .
 ```
 ### Créer un conteneur docker 
 Nous allons maintenant créer un conteneur docker qui écoute sur le port 80 :
