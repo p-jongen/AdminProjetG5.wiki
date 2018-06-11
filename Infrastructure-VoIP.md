@@ -16,17 +16,23 @@ Les fichiers de configurations ont été modifié afin de suivre le plan d'appel
 
 
 ## Utilisation
-### Ajout d'un utilisateur
-L'ajout d'un utilisateur se fait dans le fichier users.conf. Il faut suivre le modèle suivant : 
 
-``` [IDNum](default_template)
+### Ajout, Modification ou Suppression d'un utilisateur
+
+L'ajout la modification ou la suppression d'un utilisateur se fait dans le fichier users.conf. Le modèle est le suivant : 
+
+``` 
+[XXXX](default_template)
 fullname = Prenom Nom
 username = username
 secret = motdepasse
-mailbox = MailBox_Number
-context = Contexte ```
+mailbox = XXXX
+context = Contexte 
+```
 
+De plus, une fois cela fait, il faut modifier en consséquence le fichier voicemail.conf. La voicemail de notre utilisateur est situé dans le fichier sous la forme suivante : 
 
-
-
-## Problèmes rencontré
+```
+[Contexte_vm]
+XXXX => , Prenom Nom 
+```
