@@ -6,9 +6,27 @@ Les fichiers de configuration sont les suivants :
 
 
 ## Installation
-### Installation de l'image
+
+Pour l'installation de la voip, la première étape est de monter un container ubuntu. Ensuite nous avons suivi le tutorial suivant afin d'installer le service asterisk : 
+https://doc.ubuntu-fr.org/asterisk
+
+Les fichiers de configurations ont été modifié afin de suivre le plan d'appel suivant : 
+
+![](https://image.ibb.co/cY1EiT/Capture.jpg)
 
 
 ## Utilisation
+### Ajout d'un utilisateur
+L'ajout d'un utilisateur se fait dans le fichier users.conf. Il faut suivre le modèle suivant : 
+
+``` [IDNum](default_template)
+fullname = Prenom Nom
+username = username
+secret = motdepasse
+mailbox = MailBox_Number
+context = Contexte ```
+
+
+
 
 ## Problèmes rencontré
