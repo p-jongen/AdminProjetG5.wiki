@@ -42,7 +42,10 @@ $ ./setup.sh config dkim
 $ docker-compose up -d mail
 ```
 
-# Utilisation
+### Connecté vous à votre boîte mail
+Lorsque les étapes précédentes on été effectuer, télécharger votre boîte mail favorite (nous vous recommandons Thunderbird pour sa facilité de configuration).<br>
+Entrez ensuite vos adresse email est les configuration nécessaire.<br>
+Vous devirez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses.
 
 # Problèmes rencontrés
 ### Problème au niveau du _docker-compose.yml_
