@@ -4,7 +4,8 @@ Pour notre serveur DNS, nous employons bind. Nous avons tester de personnaliser 
 
 ## Installation
 
-###Pull Dockerfile
+### Pull Dockerfile
+
 Tout d'abord il nous faut construire l'image de Bind. Une image nous a été proposer pas notre professeur, nous avons donc choisi celle là. Voici la commande pour la pull
 ```sudo docker pull sameersbn/bind ```
 
@@ -24,6 +25,12 @@ $docker exec -it DNS bash
 
 ## Utilisation
 
+Pour connaitre l’adresse IP d'un site grace au DNS de "localhost"
+
+``` dig @localhost www.google.com ```
+
+``` nmap -Pn [VPS] ```
 
 
 ## Problème rencontré
+
