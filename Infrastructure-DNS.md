@@ -1,5 +1,5 @@
 # Explication
-Pour notre serveur DNS, nous utilisons bind. Nous avons tester de personnaliser un dockerfile pré fait que nous avons trouvé en ligne. Après installation, nous avons rencontrer bien des problèmes que nous développerons dans la section "Problème rencontré". Nous avons fait de notre mieux, après avoir corrigé les problèmes directement depuis l'intérieur d'un container docker, pour remettre a jour le Dockerfile au fur et à mesure
+Pour notre serveur DNS, nous utilisons bind. Nous avons essayé d'utiliser un dockerfile pré-fait que nous avons trouvé en ligne. Après installation, nous avons rencontré bien des problèmes que nous développerons dans la section problèmes du rapport technique. Après avoir corrigé les problèmes directement depuis l'intérieur d'un container docker, nous avons fait de notre mieux pour remettre à jour le Dockerfile au fur et à mesure.
 
 
 # Installation
