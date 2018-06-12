@@ -1,7 +1,7 @@
-## Explication
+###+ Explication
 Notre implémentation de la base de données se base sur mysql. Grace à cette infrastructure, il vous est possible de créer des users, des bases de données, des tables, ...
 
-## Installation
+### Installation
 Tout d'abord, il vous faut pull la dernière image mysql officiel<br>
 ```
 $ sudo docker pull mysql/mysql-server:latest
@@ -39,9 +39,9 @@ CREATE TABLE tablename(id INT, nom VARCHAR(20), prix INT);
 INSERT INTO tablename (id,nom,prix) VALUES(idvalue,"nomvalue",10);
 ```
 
-## Utilisation
+### Utilisation
 L'utilisation et l'entretiens de la base de donnée mysql est assez simple, il vous suffit d'utiliser les même commandes que dans l'installation.<br>
 Vous pouvez par exemple créer une nouvelle table composé de différentes colonnes et y placé des valeurs assez aisément.
 
-## Problèmes rencontré
+### Problèmes rencontré
 Nous n'avons rencontrez aucun problème lors de cette installations.
