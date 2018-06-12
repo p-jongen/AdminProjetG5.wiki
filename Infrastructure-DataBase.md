@@ -1,4 +1,4 @@
-###+ Explication
+### Explication
 Notre implémentation de la base de données se base sur mysql. Grace à cette infrastructure, il vous est possible de créer des users, des bases de données, des tables, ...
 
 ### Installation
