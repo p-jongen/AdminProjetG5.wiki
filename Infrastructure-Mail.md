@@ -65,7 +65,3 @@ $ sudo ./setup.sh email add user@wt5.ephec-ti.be password
 ```
 \$ sudo ./setup.sh email update user@wt5.ephec-ti.be password
 ```
-
-# Problèmes rencontrés
-### Problème au niveau du _docker-compose.yml_
-Nous avons rencontrez un problèmes lorsque nous avons directement changer le contenu du fichier _docker-compose.yml_, de cause d'indentation probablement. Pour cette raison nous vous conseillons d'utiliser le _.env_ afin de modifier votre _docker-compose.yml_.
