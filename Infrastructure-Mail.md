@@ -49,7 +49,7 @@ Vous dévriez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses
 
 # Utilisation
 Afin que ce service mail soit durable, voici quelques points qui vous aiderons à bien l'entretenir.
-Tout d'abord connectez-vous au vps et en fonction de la tâche à effectuer, entrez les commande suivante :\\
+Tout d'abord connectez-vous au vps et en fonction de la tâche à effectuer, entrez les commande suivante :
 
 ### Ajout d'adresse(s) mail
 ```
