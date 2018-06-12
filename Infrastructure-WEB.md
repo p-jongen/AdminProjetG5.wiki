@@ -33,6 +33,3 @@ Il vous suffit d’accéder au vps et de modifier directement dans le fichier du
 
 ### Implémentation d'un nouveau site
 Il vous suffit de placer à l'endroit adéquat le(s) fichier(s) pour votre site web mais également de créer votre fichier de config. N'oubliez pas de modifier votre DNS en y ajoutant le record.
-
-# Problèmes rencontrés
-L'un des problèmes majeur que nous avons rencontré est un plantage total de notre container lorsque nous avons voulu implémenté le partage de fichier. Celui-ci utilisant le port 80, il a créer un processus qui utilisait aussi le port 80, nous avons du donc recommencer notre container après avoir supprimé ce processus.
