@@ -23,9 +23,9 @@ $ curl -o .env https://raw.githubusercontent.com/tomav/docker-mailserver/master/
 ```
 
 ### Modifier le fichier _.env_ 
-En modifiant le fichier _.env_, à votre guise, vous allez générer votre propre _docker-compose.yml_.
+En modifiant le fichier _.env_ à votre guise, vous allez générer votre propre _docker-compose.yml_.
 
-Vérifier que docker-compose 1.6 ou supérieur est bien installer.
+Vérifiez que docker-compose 1.6 ou supérieur est bien installé.
 
 ### Créer vos compte mail
 ```
@@ -42,14 +42,14 @@ $ ./setup.sh config dkim
 $ docker-compose up -d mail
 ```
 
-### Connecté vous à votre boîte mail
-Lorsque les étapes précédentes on été effectuer, télécharger votre boîte mail favorite (nous vous recommandons Thunderbird pour sa facilité de configuration).<br>
-Entrez ensuite vos adresse email est les configuration nécessaire.<br>
-Vous dévriez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses.
+### Connectez-vous à votre boîte mail
+Lorsque les étapes précédentes ont été effectuées, téléchargez votre boîte mail favorite (nous vous recommandons Thunderbird pour sa facilité de configuration).<br>
+Entrez ensuite vos adresses email et les configurations nécessaires.<br>
+Vous devriez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses.
 
 # Utilisation
-Afin que ce service mail soit durable, voici quelques points qui vous aiderons à bien l'entretenir.
-Tout d'abord connectez-vous au vps et en fonction de la tâche à effectuer, entrez les commande suivante :
+Afin que ce service mail soit durable, voici quelques points qui vous aideront à bien l'entretenir.
+Tout d'abord connectez-vous au vps et, en fonction de la tâche à effectuer, entrez les commandes suivantes :
 
 ### Ajout d'adresse(s) mail
 ```
