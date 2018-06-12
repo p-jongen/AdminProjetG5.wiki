@@ -6,7 +6,7 @@ Pour notre serveur DNS, nous utilisons bind. Nous avons essayé d'utiliser un do
 
 ### Pull Dockerfile
 
-Tout d'abord il nous faut construire l'image de Bind. Une image nous a été proposer pas notre professeur, nous avons donc choisi celle là. Voici la commande pour la pull
+Tout d'abord il nous faut construire l'image de Bind. Une image nous a été proposée pas notre professeur, nous avons donc choisi celle-là. Voici la commande pour la pull :
 ```
 $ sudo docker pull sameersbn/bind
 ```
@@ -33,7 +33,7 @@ $ docker exec -it DNS bash
 
 # Utilisation
 
-Pour connaitre l’adresse IP d'un site grace au DNS de "localhost"
+Pour connaître l’adresse IP d'un site grâce au DNS de "localhost" :
 
 ```
 $ sudo dig @localhost www.google.com
