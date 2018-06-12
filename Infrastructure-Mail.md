@@ -1,7 +1,7 @@
 # Explication
-Notre serveur mail se base sur un projet Github assez réputer nomée [tomav/docker-mailserver](https://github.com/tomav/docker-mailserver). 
+Notre serveur mail se base sur un projet Github assez réputé nomé [tomav/docker-mailserver](https://github.com/tomav/docker-mailserver). 
 
-Ce projet utilise l'image docker issu de [tvial/docker-mailserver/](https://hub.docker.com/r/tvial/docker-mailserver/), don't je vais vous expliquer les différente étapes afin de le configurer sur cette page.
+Ce projet utilise l'image docker issu de [tvial/docker-mailserver/](https://hub.docker.com/r/tvial/docker-mailserver/) dont nous allons vous expliquer les différentes étapes afin de le configurer sur cette page.
 
 # Installation
 ### Obtenir la dernière image
