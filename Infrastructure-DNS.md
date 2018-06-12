@@ -1,8 +1,8 @@
-## Explication
+# Explication
 Pour notre serveur DNS, nous employons bind. Nous avons tester de personnaliser un dockerfile pré fait que nous avons trouvé en ligne. Après installation, nous avons rencontrer bien des problèmes que nous développerons dans la section "Problème rencontré". Nous avons fait de notre mieux, après avoir corrigé les problèmes directement depuis l'intérieur d'un container docker, pour remettre a jour le Dockerfile au fur et à mesure
 
 
-## Installation
+# Installation
 
 ### Pull Dockerfile
 
@@ -31,7 +31,7 @@ $ ufw status
 
 $ docker exec -it DNS bash
 
-## Utilisation
+# Utilisation
 
 Pour connaitre l’adresse IP d'un site grace au DNS de "localhost"
 
@@ -42,6 +42,4 @@ $ sudo dig @localhost www.google.com
 ```
 $ sudo nmap -Pn vps517682.ovh.net
 ```
-
-## Problème rencontré
 
