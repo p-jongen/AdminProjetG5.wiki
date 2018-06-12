@@ -45,7 +45,26 @@ $ docker-compose up -d mail
 ### Connecté vous à votre boîte mail
 Lorsque les étapes précédentes on été effectuer, télécharger votre boîte mail favorite (nous vous recommandons Thunderbird pour sa facilité de configuration).<br>
 Entrez ensuite vos adresse email est les configuration nécessaire.<br>
-Vous devirez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses.
+Vous dévriez pouvoir maintenant envoyer des e-mails depuis et vers ces adresses.
+
+# Utilisation
+Afin que ce service mail soit durable, voici quelques points qui vous aiderons à bien l'entretenir.
+Tout d'abord connectez-vous au vps et en fonction de la tâche à effectuer, entrez les commande suivante :\\
+
+### Ajout d'adresse(s) mail
+```
+$ sudo ./setup.sh email add user@wt5.ephec-ti.be password
+```
+
+### Retrait d'adresse(s) mail
+```
+\$ sudo ./setup.sh email del user@wt5.ephec-ti.be
+```
+
+### Modification du mot de passe
+```
+\$ sudo ./setup.sh email update user@wt5.ephec-ti.be password
+```
 
 # Problèmes rencontrés
 ### Problème au niveau du _docker-compose.yml_
