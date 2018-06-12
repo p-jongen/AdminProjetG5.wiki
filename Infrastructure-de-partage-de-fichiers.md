@@ -17,6 +17,9 @@ HTTPS_PORT=443
 ```
 Ensuite construire le container 
 ```
+docker-compose up -d
+```
 Il ne faut pas oublié de placer le bon records dans le DNS
+
 # Utilisation
 L'utilisation est très simple et intuitive, une fois la page atteinte, il vous suffit de créer vos utilisateurs, vos groupe et vous êtes fin prêt à partager vos ficher.
