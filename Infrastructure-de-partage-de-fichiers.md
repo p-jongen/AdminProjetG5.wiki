@@ -2,7 +2,9 @@
 Notre service de partage de fichier se base sur l'alternative Owncloud qui utilise WebDav.
 
 # Installation
-Il faut en premier lieux récupérer le docker-compose.yml
+
+### Récupérer le docker-compose.yml et le fichier .env
+Il vous faut donc le récuperer depuis le github de owncloud.
 ```
 $ wget https://raw.githubusercontent.com/owncloud-docker/server/master/docker-compose.yml
 ```
@@ -15,11 +17,13 @@ ADMIN_PASSWORD=admin
 HTTP_PORT=80
 HTTPS_PORT=443
 ```
-Ensuite construire le container 
+### Construire le container
+Une simple commande ici
 ```
 docker-compose up -d
 ```
-Il ne faut pas oublié de placer le bon records dans le DNS
+### Modifier le DNS
+Tout comme pour chaque page web, il faudra modifier les fichier du serveur DNS en y ajoutant un record par exemple.
 
 # Utilisation
 L'utilisation est très simple et intuitive, une fois la page atteinte, il vous suffit de créer vos utilisateurs, vos groupe et vous êtes fin prêt à partager vos ficher.
