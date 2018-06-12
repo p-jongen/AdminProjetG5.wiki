@@ -40,5 +40,5 @@ INSERT INTO tablename (id,nom,prix) VALUES(idvalue,"nomvalue",10);
 ```
 
 # Utilisation
-L'utilisation et l'entretiens de la base de donnée mysql est assez simple, il vous suffit d'utiliser les même commandes que dans l'installation.<br>
-Vous pouvez par exemple créer une nouvelle table composé de différentes colonnes et y placé des valeurs assez aisément.
+L'utilisation et l'entretien de la base de données mysql est assez simple, il vous suffit d'utiliser les même commandes que dans l'installation.<br>
+Vous pouvez par exemple créer une nouvelle table composée de différentes colonnes et y placer des valeurs assez aisément.
