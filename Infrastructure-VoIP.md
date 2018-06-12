@@ -1,13 +1,13 @@
 ## Explication
 Les fichiers de configuration sont les suivants :<br>
-      - users.conf : les différents utilisateurs y sont configuré<br>
-      - extension.conf : tout le plan d'appel (ou DialPlan) y est detaillé<br>
+      - users.conf : les différents utilisateurs y sont configurés<br>
+      - extension.conf : tout le plan d'appel (ou DialPlan) y est détaillé<br>
       - sip.conf : décrit l'organisation des canaux SIP<br>
 
 
 ## Installation
 
-Pour l'installation de la voip, la première étape est de monter un container ubuntu. Ensuite nous avons suivi le tutorial suivant afin d'installer le service asterisk : 
+Pour l'installation de la VoIP, la première étape est de monter un container ubuntu. Ensuite, afin d'installer le service asterisk, nous avons suivi le tutoriel suivant : 
 https://doc.ubuntu-fr.org/asterisk
 
 Les fichiers de configurations ont été modifié afin de suivre le plan d'appel suivant : 
