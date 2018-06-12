@@ -16,8 +16,8 @@ $ sudo docker container run --detach --publish 80:80 --name nom_container --moun
 Si ce n'est pas déjà fait, mettez les par exemple dans _var/www/site_
 ### Créer les fichiers _.conf_ pour les différentes pages web
 A partir du fichier _000-default.conf_ls se trouvant dans _etc/apache2/sites-available/_ (dans la racine), créez les différents fichiers _[.conf](https://github.com/p-jongen/AdminProjetG5/blob/master/web/monsite.conf)_ pour chaque page web.
-### Liées les .conf et les site
-Actions à répéter pour autant de site que désirer
+### Lier les .conf et les sites
+Actions à répéter pour autant de sites que vous le désirez
 ```
 $ a2ensite monsite.conf
 ```
@@ -26,10 +26,10 @@ $ a2ensite monsite.conf
 $ service apache2 reload
 ```
 # Utilisation
-L'utilisation est un peux plus compliqué que pour la base de données mais reste cependant possible.
+L'utilisation est un peu plus compliquée que pour la base de données mais reste cependant possible.
 
 ### Modification d'un site actuel
 Il vous suffit d’accéder au vps et de modifier directement dans le fichier du site désiré dans le répertoire ~/web/site.
 
 ### Implémentation d'un nouveau site
-Il vous suffit de placer à l'endroit adéquat le(s) fichier(s) pour votre site web mais également de créer votre fichier de config. N'oubliez pas de modifier votre DNS en y ajoutant le record.
+Il vous suffit de placer, à l'endroit adéquat, le(s) fichier(s) pour votre site web mais également de créer votre fichier de config. N'oubliez pas de modifier votre DNS en y ajoutant le record.
