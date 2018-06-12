@@ -12,7 +12,7 @@ https://doc.ubuntu-fr.org/asterisk
 
 Les fichiers de configurations ont été modifié afin de suivre le plan d'appel suivant : 
 
-![](https://image.ibb.co/cY1EiT/Capture.jpg)
+![](https://image.ibb.co/f3rj08/Capture.jpg)
 
 
 ## Utilisation
